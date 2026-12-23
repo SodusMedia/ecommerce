@@ -1,0 +1,99 @@
+#root { min-height: 100vh; }
+.site-header { height: 76px; padding: 0 6%; display: flex; align-items: center; justify-content: space-between; border-bottom: 1px solid #e8e8e8; }
+.brand { color: #111; font-size: 16px; font-weight: 800; letter-spacing: .11em; text-decoration: none; }
+.brand span { padding: 0 3px; }
+.site-header nav { display: flex; gap: 32px; }
+.site-header nav a, .cart-link { color: #171717; text-decoration: none; font-size: 13px; }
+.cart-link span { color: #666; }
+.hero { display: grid; grid-template-columns: 1fr 1fr; min-height: 540px; background: #f4f4f2; }
+.hero-copy { display: flex; flex-direction: column; align-items: flex-start; justify-content: center; padding: 72px 12%; }
+.eyebrow { font-size: 10px; font-weight: 700; letter-spacing: .16em; }
+.hero h1 { margin: 22px 0 16px; font-size: clamp(48px, 6vw, 82px); letter-spacing: -.065em; line-height: .98; }
+.hero-description { max-width: 370px; color: #555; font-size: 15px; line-height: 1.7; }
+.button { margin-top: 20px; padding: 15px 20px; text-decoration: none; font-size: 12px; font-weight: 700; }
+.button-dark { color: #fff; background: #111; }
+.button-dark span { margin-left: 20px; }
+.hero-image { min-height: 440px; background: #ddd url("https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=1400&q=90") center 45% / cover no-repeat; }
+.section-wrap { padding: 88px 6%; }
+.section-heading { display: flex; align-items: end; justify-content: space-between; margin-bottom: 30px; }
+.section-heading h2 { margin: 10px 0 0; font-size: clamp(28px, 4vw, 42px); letter-spacing: -.045em; }
+.text-link { color: #111; font-size: 12px; text-decoration: none; }
+.text-link span { margin-left: 8px; }
+.product-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 18px; }
+.product-image-wrap { position: relative; overflow: hidden; background: #f1f1ef; aspect-ratio: 4 / 5; }
+.product-image { display: block; width: 100%; height: 100%; object-fit: cover; transition: transform .35s ease; }
+.product-card:hover .product-image { transform: scale(1.035); }
+.add-button { position: absolute; right: 12px; bottom: 12px; width: 38px; height: 38px; border: 0; border-radius: 50%; background: #fff; color: #111; font-size: 23px; cursor: pointer; }
+.add-button:focus-visible, a:focus-visible { outline: 2px solid #111; outline-offset: 3px; }
+
+.product-info { 
+    display: flex; 
+    justify-content: space-between; 
+    gap: 10px; 
+    padding-top: 14px; 
+}
+
+.product-info h3, .product-info p {
+    margin: 0; 
+}
+
+.product-info h3, .product-info span { 
+    font-size: 13px; 
+    font-weight: 600; 
+}
+
+.product-info p { 
+    margin-top: 5px; 
+    color: #777; 
+    font-size: 12px; 
+}
+
+.product-info > span { 
+    white-space: nowrap; 
+}
+
+@media (max-width: 760px) {
+  .site-header { height: 64px; padding: 0 5%; }
+  .site-header nav { gap: 14px; }
+  .hero { grid-template-columns: 1fr; }
+  .hero-copy { padding: 64px 8%; }
+  .hero-image { min-height: 320px; }
+  .section-wrap { padding: 60px 5%; }
+  .product-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px 12px; }
+  .section-heading { align-items: start; gap: 16px; }
+}
+
+
+@media (max-width: 390px) {
+     
+    .site-header nav { 
+        gap: 10px; 
+    } 
+
+    .site-header nav a, .cart-link {
+         font-size: 12px;
+         } 
+}
+
+
+
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; background: #fff; color: #111; font-family: Arial, Helvetica, sans-serif; }
+button, a { font: inherit; }
+
+.about-section { padding: 80px 8%; background: #f4f4f2; }
+.about-section h2 { margin: 12px 0; font-size: clamp(32px, 5vw, 54px); letter-spacing: -.05em; }
+.about-section > p:not(.eyebrow) { max-width: 560px; color: #555; font-size: 15px; line-height: 1.7; }
+.about-section .text-link { display: inline-block; margin-top: 14px; }
+.services-section { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; padding: 44px 8%; border-top: 1px solid #e8e8e8; }
+.service-item h3 { margin: 0 0 8px; font-size: 14px; }
+.service-item p { margin: 0; color: #666; font-size: 13px; line-height: 1.5; }
+.site-footer { display: flex; flex-direction: column; align-items: center; gap: 16px; padding: 48px 6% 28px; background: #111; color: #fff; text-align: center; }
+.site-footer .brand { color: #fff; }
+.site-footer p { margin: 0; color: #ccc; font-size: 13px; }
+.footer-links { display: flex; gap: 22px; }
+.footer-links a { color: #fff; font-size: 13px; text-decoration: none; }
+.site-footer small { margin-top: 12px; color: #aaa; font-size: 12px; }
+@media (max-width: 600px) { .services-section { grid-template-columns: 1fr; gap: 22px; padding: 36px 8%; } }
