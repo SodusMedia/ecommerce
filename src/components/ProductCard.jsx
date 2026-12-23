@@ -7,7 +7,7 @@ export default function ProductCard({ product, onAdd }) {
       </div>
       <div className="product-info">
         <div><h3>{product.name}</h3><p>{product.category}</p></div>
-        <span>${product.price}</span>
+        <span>₦{product.price}</span>
       </div>
     </article>
   );

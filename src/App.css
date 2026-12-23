@@ -48,6 +48,8 @@
     font-size: 12px; 
 }
 
+
+
 .product-info > span { 
     white-space: nowrap; 
 }
@@ -65,7 +67,7 @@
 
 
 @media (max-width: 390px) {
-     
+
     .site-header nav { 
         gap: 10px; 
     } 
