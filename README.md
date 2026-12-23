@@ -1,16 +1,52 @@
-# React + Vite
+# Form & Field — E-commerce Storefront
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A clean, responsive storefront built with React and Vite. Browse a curated product collection, add items to the cart counter, and learn more about the store.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- Responsive storefront layout
+- Product cards with images, categories, and prices
+- Add-to-cart interaction with a live item count
+- About, shopping benefits, and footer sections
+- Black-and-white styling with Arial typography
 
-## React Compiler
+## Built with
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- React
+- Vite
+- CSS
 
-## Expanding the ESLint configuration
+## Getting started
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Install the project dependencies:
+
+```bash
+npm install
+Start the development server:
+
+npm run dev
+Open the local URL printed in your terminal to view the site.
+
+Project structure
+src/
+├── components/
+│   ├── About.jsx
+│   ├── Footer.jsx
+│   ├── Header.jsx
+│   ├── ProductCard.jsx
+│   └── Services.jsx
+├── App.jsx
+├── App.css
+├── index.css
+└── main.jsx
+index.html
+Customizing the storefront
+Edit the product list in src/App.jsx to change product names, prices, categories, and images.
+Update src/components/Header.jsx, About.jsx, Services.jsx, and Footer.jsx to customize the site content.
+Adjust layout and component styles in src/App.css; global styles are in src/index.css.
+
+
+Notes
+The cart count in this starter is held in React state for demonstration. It resets when the page reloads and does not create orders or process payments. Product photos are sample remote images; replace them with images you have permission to use before publishing.
+
+The `npm run dev` command is the standard Vite development command; use the package manager and scripts your project already has if they differ.
